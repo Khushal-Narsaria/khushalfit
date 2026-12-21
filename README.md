@@ -1,6 +1,7 @@
-# KhushalFit
+# KhushalFit · FitDuo
 
-This repository only hosts the published KhushalFit web app:
-https://khushal-narsaria.github.io/khushalfit/
+[Open the app](https://khushal-narsaria.github.io/khushalfit/) · [Portfolio](https://khushal-narsaria.github.io/)
 
-The built site lives on the `gh-pages` branch. The source code is private.
+Choose a profile on the welcome screen to start a session on a shared phone.
+
+This public repository hosts the [published build](https://github.com/Khushal-Narsaria/khushalfit/tree/gh-pages). The application source is private.
